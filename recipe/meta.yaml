@@ -1,18 +1,18 @@
 {% set name = "django-large-image" %}
-{% set version = "0.10.0" %}
+{% set version = "0.10.4" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/django-large-image-{{ version }}.tar.gz
-  sha256: 97b564d8eee6adf5b8a65cf71cdd5cea5362fa794ff80583e045e028d03817bd
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: 0cb04b0ae14a0a38660a5b4c06f5b2d4b35e54f1b61fc7c697265869c49dee8a
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   host:
